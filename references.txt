@@ -1,9 +1,11 @@
 [1] National Academies of Sciences, Engineering, and Medicine. 2022. A Research Strategy for Ocean-Based Carbon Dioxide Removal and Sequestration. National Academies Press. https://doi.org/10.17226/26278.
 
-[2] Ocean Networks Canada Society. 2018. Endeavour North Current Meter Deployed 2018-06-28. Ocean Networks Canada Society. https://doi.org/10.34943/60d4733b-54f4-441a-a75b-cb2d7f829b2a. Subset Query: 49167857. Accessed 2026-11-28.
+[2] “Canpac Valkyrie,” Canpac Marine Services. [Online]. Available: https://canpacmarine.com/canpac-valkyrie. [Accessed: Nov. 28, 2026]
 
-[3] Hersbach, H., Bell, B., Berrisford, P., Biavati, G., Horányi, A., Muñoz Sabater, J., Nicolas, J., Peubey, C., Radu, R., Rozum, I., Schepers, D., Simmons, A., Soci, C., Dee, D., & Thépaut, J.-N. (2023). ERA5 hourly data on single levels from 1940 to present. Copernicus Climate Change Service (C3S) Climate Data Store (CDS). https://doi.org/10.24381/cds.adbb2d47 (Accessed 28-Nov-2026).
+[3] Ocean Networks Canada Society. 2018. Endeavour North Current Meter Deployed 2018-06-28. Ocean Networks Canada Society. https://doi.org/10.34943/60d4733b-54f4-441a-a75b-cb2d7f829b2a. Subset Query: 49167857. Accessed 2026-11-28.
 
-[4] C. A. Pinto and M. Gomes, “Finite element analysis of flexible pipes: Bending combined with tensile load,” 2017, doi: 10.13140/RG.2.2.20576.17927
+[4] Hersbach, H., Bell, B., Berrisford, P., Biavati, G., Horányi, A., Muñoz Sabater, J., Nicolas, J., Peubey, C., Radu, R., Rozum, I., Schepers, D., Simmons, A., Soci, C., Dee, D., & Thépaut, J.-N. (2023). ERA5 hourly data on single levels from 1940 to present. Copernicus Climate Change Service (C3S) Climate Data Store (CDS). https://doi.org/10.24381/cds.adbb2d47 (Accessed 28-Nov-2026).
 
-[5] J. A. Witz, “A case study in the cross-section analysis of flexible risers,” Marine Structures, vol. 9, pp. 885–904, 1996, doi: 10.1016/0951-8339(95)00035-6.
+[5] C. A. Pinto and M. Gomes, “Finite element analysis of flexible pipes: Bending combined with tensile load,” 2017, doi: 10.13140/RG.2.2.20576.17927
+
+[6] J. A. Witz, “A case study in the cross-section analysis of flexible risers,” Marine Structures, vol. 9, pp. 885–904, 1996, doi: 10.1016/0951-8339(95)00035-6.
